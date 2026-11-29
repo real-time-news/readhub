@@ -1,6 +1,192 @@
 [
   {
     "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "格隆汇" },
+      { "siteName": "IT 之家" },
+      { "siteName": "第一财经" }
+    ],
+    "summary": "我国核电领域首个自主可控的三维工厂设计软件「核枢龙宸」正式发布。一座百万千瓦级核电机组背后有上千人的研发设计团队，数据一致性容不得半点差错 ...",
+    "id": "8yRzQ5FNOti",
+    "order": 1795945844623,
+    "createdAt": "2026-11-29T09:50:44.623Z",
+    "publishDate": "2026-11-29T09:50:44.623Z",
+    "title": "我国首个核电设计「源头工具」发布",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 17:50:44",
+    "uuid": "4a647d0e-aab7-4581-bead-096436e4736b"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，宣布启动 AI 驱动的自主物理实验室 ...",
+    "id": "8yRkMPF0v3H",
+    "order": 1795943728003,
+    "createdAt": "2026-11-29T09:15:28.003Z",
+    "publishDate": "2026-11-29T09:15:28.003Z",
+    "title": "李政道研究所启动 AI 驱动的自主物理实验室",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 17:15:28",
+    "uuid": "7894de2d-76f7-4567-9e6d-d1872c767322"
+  },
+  {
+    "newsArray": [
+      { "siteName": "IT 之家" },
+      { "siteName": "maomu.com" },
+      { "siteName": "第一财经" }
+    ],
+    "summary": "MiniMax 在技术博客中披露，其内部最智能的模型已具备规模化逆向工程实力，能自主编排多个智能体，对复杂闭源软件进行端到端功能复刻，工程规模与自动化程度远超单点人工分析 ...",
+    "id": "8yRuMOsA6oW",
+    "order": 1795943728531,
+    "createdAt": "2026-11-29T09:15:28.531Z",
+    "publishDate": "2026-11-29T09:15:28.531Z",
+    "title": "MiniMax 披露内部最智能模型已具备逆向工程能力",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 17:15:28",
+    "uuid": "1b141660-4194-4beb-a98c-a4aee035cda7"
+  },
+  {
+    "newsArray": [
+      { "siteName": "maomu.com" },
+      { "siteName": "36Kr" },
+      { "siteName": "虎嗅网" }
+    ],
+    "summary": "知乎通过砺思星深、杭州程砚间接持股 DeepSeek 约 0.25%，出资 15 亿元占其现金储备超三分之一，同时与 DeepSeek 达成内容合作，以 RAG 方式提供内容检索并导流 ...",
+    "id": "8yRiH6iDn9S",
+    "order": 1795943727989,
+    "createdAt": "2026-11-29T09:15:27.989Z",
+    "publishDate": "2026-11-29T09:15:27.989Z",
+    "title": "知乎间接入股 DeepSeek 并达成内容合作 股价大涨",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 17:15:27",
+    "uuid": "8cb99730-3dfa-4cda-9d0f-9ceb9a448ddb"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "快科技" }
+    ],
+    "summary": "2026 年 11 月 29 日，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，成功将银河航天研制的中科卫星 12 星、13 星送入预定轨道，任务圆满成功 ...",
+    "id": "8yRl4uppUMg",
+    "order": 1795943724793,
+    "createdAt": "2026-11-29T09:15:24.793Z",
+    "publishDate": "2026-11-29T09:15:24.793Z",
+    "title": "两颗智能 SAR 卫星升空，单星算力超 200TOPS",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 17:15:24",
+    "uuid": "c3c0d58a-9c82-4b65-b950-98648948c974"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "Waymo 因 Robotaxi 多次驶入封闭高速车道，在美国召回近 4500 辆搭载第五代和第六代自动驾驶系统的车辆 ...",
+    "id": "8yRswhl9wTT",
+    "order": 1795943724799,
+    "createdAt": "2026-11-29T09:15:24.799Z",
+    "publishDate": "2026-11-29T09:15:24.799Z",
+    "title": "Waymo 召回近 4500 辆自动驾驶车 加州暂停高速运营",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 17:15:24",
+    "uuid": "1700e9b0-2213-4e62-b108-0f621eb64c55"
+  },
+  {
+    "newsArray": [
+      { "siteName": "快科技" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "小米武汉科技园开园活动在武汉光谷举行，小米创办人、董事长兼 CEO 雷军现身现场，与嘉宾共举小米粥庆贺 ...",
+    "id": "8yRR4zOplIH",
+    "order": 1795942816909,
+    "createdAt": "2026-11-29T09:00:16.909Z",
+    "publishDate": "2026-11-29T09:00:16.909Z",
+    "title": "小米武汉科技园启用，雷军等以小米粥庆祝布局武汉九年",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 17:00:16",
+    "uuid": "9bc0449f-011d-4845-be94-1344fee26342"
+  },
+  {
+    "newsArray": [
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" },
+      { "siteName": "格隆汇" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "DeepMind 新任负责人科雷・卡武克丘奥卢表示，DeepMind 近期模型能力跃升、发布节奏加快，得益于递归式自我改进技术的进展，该技术可让 AI 系统改进自身，同时他强调为防止能力远超人类的 AI 失控，谷歌不会完全放弃人工监督 ...",
+    "id": "8yRjeCcU4Uo",
+    "order": 1795939814445,
+    "createdAt": "2026-11-29T08:10:14.445Z",
+    "publishDate": "2026-11-29T08:10:14.445Z",
+    "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 16:10:14",
+    "uuid": "0e332176-b5bb-438d-9548-0e3e7325c627"
+  },
+  {
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "第一财经" },
+      { "siteName": "财联社" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "万丰股份 (603172.SH) 公告，拟以自有资金和自筹资金通过集中竞价交易方式回购股份，回购资金总额不低于 2500 万元且不超过 5000 万元，回购价格不超过 20 元/股 ...",
+    "id": "8yRteBrVMCY",
+    "order": 1795939270860,
+    "createdAt": "2026-11-29T08:01:10.860Z",
+    "publishDate": "2026-11-29T08:01:10.860Z",
+    "title": "万丰股份：拟 2500 万元至 5000 万元回购公司股份",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 16:01:10",
+    "uuid": "239839c9-6598-4600-8558-9411c4d6d318"
+  },
+  {
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" },
+      { "siteName": "第一财经" },
+      { "siteName": "界面" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "36Kr" },
+      { "siteName": "新浪科技" },
+      { "siteName": "新浪科技" },
+      { "siteName": "新浪科技" },
+      { "siteName": "每经网" }
+    ],
+    "summary": "*ST 瑞茂收到中国证监会出具的《立案告知书》，因公司涉嫌信息披露违法违规，中国证监会决定对公司立案 ...",
+    "id": "8yRswfEkxnu",
+    "order": 1795938665801,
+    "createdAt": "2026-11-29T07:51:05.801Z",
+    "publishDate": "2026-11-29T07:51:05.801Z",
+    "title": "*ST 瑞茂：因涉嫌信息披露违法违规，被证监会立案",
+    "type": "topic",
+    "up": false,
+    "date": "2026-11-29 15:51:05",
+    "uuid": "a141742f-49e5-4273-8032-bcc51a39b71c"
+  },
+  {
+    "newsArray": [
       { "siteName": "IT 之家" },
       { "siteName": "格隆汇" },
       { "siteName": "新浪科技" },
