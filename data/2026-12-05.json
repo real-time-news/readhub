@@ -1,6 +1,172 @@
 [
   {
     "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "VoidStation 是面向客厅娱乐设备使用者的独立 Linux 发行版，目标是搭建家庭娱乐中心，覆盖电影播放、音乐欣赏、网络流媒体和游戏等场景 ...",
+    "id": "8ybMMtMmhwk",
+    "order": 1796442026237,
+    "createdAt": "2026-12-05T03:40:26.237Z",
+    "publishDate": "2026-12-05T03:40:26.237Z",
+    "title": "VoidStation 推出客厅娱乐 Linux 发行版",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 11:40:26",
+    "uuid": "da272437-2ff1-42df-b010-0e9f22c2c071"
+  },
+  {
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "summary": "Anthropic 联合创始人兼首席科学官 Jared Kaplan 发表长文，公开 2023 年 Claude 1 以来完整的预训练损失变化曲线与内部综合能力评估数据，回应 OpenAI 首席科学家 Jakub Pachocki 此前公开的自家损失趋势 ...",
+    "id": "8ybVdRBvfYQ",
+    "order": 1796439312663,
+    "createdAt": "2026-12-05T02:55:12.663Z",
+    "publishDate": "2026-12-05T02:55:12.663Z",
+    "title": "Anthropic 公开预训练损失曲线，曝光 3 款未发布内部模型",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 10:55:12",
+    "uuid": "1c33d2ac-8dd2-4090-81b7-7bbe10463ab5"
+  },
+  {
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "summary": "上海人工智能实验室与新加坡管理大学联合发布预训练引擎 LoopTitan，基于 482 组实验得出结论：严格对齐存储参数量、训练算力、推理 KV Cache 三项预算后，Looped MoE（跨层参数复用）的参数复用本身几乎无额外收益，其过往涨点主要来自模型拉深压窄、切细专家的形状调整及残差缩放 ...",
+    "id": "8ybVdHQBfyg",
+    "order": 1796439312665,
+    "createdAt": "2026-12-05T02:55:12.665Z",
+    "publishDate": "2026-12-05T02:55:12.665Z",
+    "title": "LoopTitan 研究：同预算下 Looped MoE 参数复用几无收益",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 10:55:12",
+    "uuid": "b803a046-5a0c-4ee3-baba-68b378029dfc"
+  },
+  {
+    "newsArray": [
+      { "siteName": "华尔街见闻" },
+      { "siteName": "IT 之家" },
+      { "siteName": "格隆汇" }
+    ],
+    "summary": "在台积电亚利桑那州新厂奠基仪式上，台积电董事长魏哲家开场表明公司已无多余晶圆可分配给客户，称是设备供应商未提供足够机台导致无法生产足够晶圆，还点名 ASML、应用材料、科林研发的相关负责人，让客户不用紧逼台积电，去找设备供应商谈 ...",
+    "id": "8ybSn9JPRgO",
+    "order": 1796439019795,
+    "createdAt": "2026-12-05T02:50:19.795Z",
+    "publishDate": "2026-12-05T02:50:19.795Z",
+    "title": "苏姿丰当场向魏哲家要晶圆，AMD 承诺协助台积电美国新厂满产",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 10:50:19",
+    "uuid": "49beecbb-c281-41f0-a087-621d93d7d6d4"
+  },
+  {
+    "newsArray": [
+      { "siteName": "techflowpost.com" },
+      { "siteName": "每经网" },
+      { "siteName": "格隆汇" }
+    ],
+    "summary": "字节跳动大模型后训练相关负责人朱文佳表示，字节与海外前沿实验室仍存在较大差距，对方在技术认知、工程经验、资源投入上有先发优势，且在方向判断上领先，2024 年下半年便押注推理期计算扩展，找到新的规模化定律，AI 代码能力的超预期进步又加速了通用智能体发展 ...",
+    "id": "8ybRWe3YtVJ",
+    "order": 1796438424374,
+    "createdAt": "2026-12-05T02:40:24.374Z",
+    "publishDate": "2026-12-05T02:40:24.374Z",
+    "title": "字节首次拆解 AGI 战略：明确放弃蒸馏这条短期见效的捷径",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 10:40:24",
+    "uuid": "4440df57-3791-47a0-beae-bca10d164f54"
+  },
+  {
+    "newsArray": [
+      { "siteName": "36Kr" },
+      { "siteName": "中国科技网" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "2026 国际能源发展论坛于 12 月 3 日至 4 日在北京举行 ...",
+    "id": "8ybFv6nCt1I",
+    "order": 1796437225967,
+    "createdAt": "2026-12-05T02:20:25.967Z",
+    "publishDate": "2026-12-05T02:20:25.967Z",
+    "title": "《世界与中国能源展望报告》预测 2060 年我国能源自给率将达 95%",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 10:20:25",
+    "uuid": "c58640a2-10ab-4424-a71e-2e68f1c8dba2"
+  },
+  {
+    "newsArray": [
+      { "siteName": "36Kr" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "首批 15 只场外股债恒定比例指数基金已正式上报，首批参与申报的共 15 家基金公司，产品涵盖债券型基金、混合型基金 ...",
+    "id": "8ybJqbRX1N4",
+    "order": 1796436035344,
+    "createdAt": "2026-12-05T02:00:35.343Z",
+    "publishDate": "2026-12-05T02:00:35.344Z",
+    "title": "首批 15 只场外股债恒定比例指数基金已上报",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 10:00:35",
+    "uuid": "887cdfea-47e4-4bd3-8023-5bfce20d0a20"
+  },
+  {
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" },
+      { "siteName": "财联社" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "穆优达®（奥氟格列隆钙片）在中国正式启动商业供货，首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品 ...",
+    "id": "8yacyZa4BvL",
+    "order": 1796435431160,
+    "createdAt": "2026-12-05T01:50:31.160Z",
+    "publishDate": "2026-12-05T01:50:31.160Z",
+    "title": "礼来中国首个口服 GLP-1 减重药穆优达启动商业供货",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 09:50:31",
+    "uuid": "d5b94f5b-92fc-490c-94e8-ab11f14f95d6"
+  },
+  {
+    "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "格隆汇" }
+    ],
+    "summary": "江苏省召开碳达峰碳中和工作推进会议，省长刘小涛出席并讲话。会议强调，要扎实推动能源绿色转型，大力发展非化石能源，加快构建新型电力系统，推广绿电直连、绿电专变等模式，稳步实现煤炭和石油消费达峰 ...",
+    "id": "8ybOWepGPhW",
+    "order": 1796435112277,
+    "createdAt": "2026-12-05T01:45:12.277Z",
+    "publishDate": "2026-12-05T01:45:12.277Z",
+    "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 09:45:12",
+    "uuid": "0bdcec48-380f-486a-b389-5e4af22e9682"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "电脑硬件厂商芝奇官方网站遭黑客入侵，部分软件下载入口被指向 12 月 1 日注册、服务器位于匈牙利的可疑域名 gskill.cfd ...",
+    "id": "8ybGcx2GRmV",
+    "order": 1796434824878,
+    "createdAt": "2026-12-05T01:40:24.878Z",
+    "publishDate": "2026-12-05T01:40:24.878Z",
+    "title": "芝奇官网下载链接遭篡改 恶意程序可远程控制设备",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-05 09:40:24",
+    "uuid": "fcd92210-f205-4542-aa2d-cda14476204c"
+  },
+  {
+    "newsArray": [
       { "siteName": "财联社" },
       { "siteName": "techflowpost.com" },
       { "siteName": "格隆汇" }
