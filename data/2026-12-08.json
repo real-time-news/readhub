@@ -1,0 +1,45 @@
+[
+  {
+    "newsArray": [{ "siteName": "微信公众号" }, { "siteName": "医药魔方" }],
+    "summary": "迈威生物宣布其自主研发的 Nectin-4 ADC 药物 9MW2821（bulumtatug fuvedotin），治疗尿路上皮癌（UC）和宫颈癌（CC）的两项 III 期研究均达到主要终点，公司正推进新药上市申请前会议（pre-BLA） ...",
+    "id": "8yezpJz0I11",
+    "order": 1796676625911,
+    "createdAt": "2026-12-07T20:50:25.911Z",
+    "publishDate": "2026-12-07T20:50:25.911Z",
+    "title": "迈威生物国产 Nectin-4 ADC 两项 III 期研究达主要终点",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 04:50:25",
+    "uuid": "d8ecc295-bf57-4d5f-aa87-ee947de7e844"
+  },
+  {
+    "newsArray": [{ "siteName": "微信公众号" }, { "siteName": "腾讯网" }],
+    "summary": "北京邮电大学联合彩云科技团队受大模型机制可解释性启发，提出 LoomFormer 架构 ...",
+    "id": "8yezoplZjXA",
+    "order": 1796676625903,
+    "createdAt": "2026-12-07T20:50:25.903Z",
+    "publishDate": "2026-12-07T20:50:25.903Z",
+    "title": "LoomFormer：当 Transformer 学会逐 Token 重织回路",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 04:50:25",
+    "uuid": "c223bf45-2b8a-4e1e-af86-ca61ce38187d"
+  },
+  {
+    "newsArray": [
+      { "siteName": "Hacker News AI" },
+      { "siteName": "daily.dev" },
+      { "siteName": "daily.dev" }
+    ],
+    "summary": "Malicious branches pushed by two HashiCorp bot accounts on 5 December ran GitHub Actions workflows and Go tests in at least six hashicorp repos, and credentials left their CI/CD environments, including release keys and Signore signing credentials ...",
+    "id": "8yfJFyTCm4s",
+    "order": 1796672112998,
+    "createdAt": "2026-12-07T19:35:12.998Z",
+    "publishDate": "2026-12-07T19:35:12.998Z",
+    "title": "Stolen HashiCorp release keys put Terraform and Vault next releases at risk",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 03:35:12",
+    "uuid": "1703e578-f716-469b-9099-e3872ef331dd"
+  }
+]
