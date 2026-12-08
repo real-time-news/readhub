@@ -1,5 +1,181 @@
 [
   {
+    "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "澎湃新闻" },
+      { "siteName": "华尔街见闻" }
+    ],
+    "summary": "8 日上午，中蒙两国第二条跨境铁路——甘其毛都至嘎舒苏海图铁路最后一对 25 米长钢轨铺设就位，铺轨全部完成，为明年全线开通运营打下坚实基础 ...",
+    "id": "8ygWXVbNpIZ",
+    "order": 1796712623806,
+    "createdAt": "2026-12-08T06:50:23.806Z",
+    "publishDate": "2026-12-08T06:50:23.806Z",
+    "title": "中蒙第二条跨境铁路铺轨全部完成",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 14:50:23",
+    "uuid": "07ac48f1-da0c-425c-adfb-1bffd8874cf1"
+  },
+  {
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "尽管 2026 年末市场出现变化，但云端服务供应商对 Agentic AI、大语言模型训练及 AI 推理等需求仍有支撑，预计 2027 年全球 AI 芯片出货量将维持双位数增长，GPU、ASIC 两大 AI 阵营竞争日趋白热化 ...",
+    "id": "8ygidpddbrV",
+    "order": 1796711447124,
+    "createdAt": "2026-12-08T06:30:47.124Z",
+    "publishDate": "2026-12-08T06:30:47.124Z",
+    "title": "机构：GPU 与 ASIC 加速竞逐，AI 芯片液冷渗透率将逾 60%",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 14:30:47",
+    "uuid": "85cfd873-730b-48ed-87df-0c72c844e86d"
+  },
+  {
+    "newsArray": [
+      { "siteName": "挖贝网" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "格隆汇" }
+    ],
+    "summary": "天顺风能公告，公司此前披露实际控制人、董事长兼总经理严俊旭被实施留置措施，后公司收到监察委员会出具的《解除留置通知书》，已解除对严俊旭的留置措施 ...",
+    "id": "8ygIZqmc2Rj",
+    "order": 1796711444713,
+    "createdAt": "2026-12-08T06:30:44.713Z",
+    "publishDate": "2026-12-08T06:30:44.713Z",
+    "title": "天顺风能：实际控制人、董事长兼总经理严俊旭解除留置",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 14:30:44",
+    "uuid": "cd32f041-5bba-4ef9-be1f-c4f5f200accb"
+  },
+  {
+    "newsArray": [
+      { "siteName": "华尔街见闻" },
+      { "siteName": "Odaily" },
+      { "siteName": "财联社" },
+      { "siteName": "IT 之家" },
+      { "siteName": "IT 之家" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "《纽约时报》在旧金山联邦法院提起诉讼，指控埃隆・马斯克旗下的 SpaceXSI 未经许可，擅自使用该新闻机构数百万篇报道文章，用于训练其人工智能聊天机器人 Grok ...",
+    "id": "8ygidmxaGlk",
+    "order": 1796713756748,
+    "createdAt": "2026-12-08T06:30:44.689Z",
+    "publishDate": "2026-12-08T07:09:16.748Z",
+    "title": "纽约时报起诉马斯克旗下 SpaceXSI，指控其擅用文章训练 AI 侵犯版权",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 14:30:44",
+    "uuid": "df8dcb69-3177-4712-8cec-8040fdc643d9"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "36Kr" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "曹操智行科技（成都）有限公司成立，经营范围包含人工智能应用软件开发、人工智能基础软件开发、智能机器人的研发、智能机器人销售等，该公司由曹操出行关联公司杭州优行科技有限公司全资持股。",
+    "id": "8ygTjbBlH4N",
+    "order": 1796713772741,
+    "createdAt": "2026-12-08T06:00:38.372Z",
+    "publishDate": "2026-12-08T07:09:32.741Z",
+    "title": "曹操出行成立智行科技公司 含 AI 及机器人业务",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 14:00:38",
+    "uuid": "0e0929dc-6ae9-46e3-944e-2cdcde20063f"
+  },
+  {
+    "newsArray": [
+      { "siteName": "新浪科技" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "微软人工智能首席执行官穆斯塔法・苏莱曼表示，微软在 AI 模型上略落后于 OpenAI 和 Anthropic 的顶尖产品是刻意为之，认为处于最前沿代价高昂，目前大概落后两到三个月 ...",
+    "id": "8ygHUkTK8D4",
+    "order": 1796713797466,
+    "createdAt": "2026-12-08T05:35:13.780Z",
+    "publishDate": "2026-12-08T07:09:57.466Z",
+    "title": "微软 AI 负责人：落后于最前沿模型两到三个月是有意为之",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 13:35:13",
+    "uuid": "b214edf8-9b97-40a6-a277-7cb62a3cdba9"
+  },
+  {
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "summary": "千问创作上线阿里新一代视频生成大模型 HappyWan，视频创作能力升级 ...",
+    "id": "8ygcuyZlZYL",
+    "order": 1796713806028,
+    "createdAt": "2026-12-08T04:55:15.198Z",
+    "publishDate": "2026-12-08T07:10:06.028Z",
+    "title": "千问创作上线阿里新一代视频生成大模型 HappyWan",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 12:55:15",
+    "uuid": "28dd3959-4234-41d6-a33f-e71200cbc3f4"
+  },
+  {
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "快科技" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "每经网" },
+      { "siteName": "新浪科技" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "每经网" }
+    ],
+    "summary": "特斯拉与 SpaceX 推进合并谈判期间，市场再度传出特斯拉拟出售上海超级工厂部分资产，潜在接手方为上汽集团的消息，特斯拉中国一位内部人士近日否认了上述消息，并称「太假了」。",
+    "id": "8ygaS3e6ndS",
+    "order": 1796713827051,
+    "createdAt": "2026-12-08T04:50:35.190Z",
+    "publishDate": "2026-12-08T07:10:27.051Z",
+    "title": "网传上海超级工厂被出售，特斯拉中国内部人士称该消息「太假了」",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 12:50:35",
+    "uuid": "5ef4ee11-d9d2-49e4-8699-32a5997297fc"
+  },
+  {
+    "newsArray": [
+      { "siteName": "新浪科技" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "澳大利亚大型连锁超市 Woolworths 宣布，在发现黑客可能未经授权访问更多系统后，暂时关闭了在线购物及 Everyday Rewards 会员奖励服务。",
+    "id": "8yga4KCOUTq",
+    "order": 1796713835215,
+    "createdAt": "2026-12-08T04:50:31.859Z",
+    "publishDate": "2026-12-08T07:10:35.215Z",
+    "title": "澳大利亚零售巨头 Woolworths 因网络安全事件暂停网上购物服务",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 12:50:31",
+    "uuid": "a206b05b-b209-4dca-b958-c196b9ef50e7"
+  },
+  {
+    "newsArray": [
+      { "siteName": "电商报" },
+      { "siteName": "电商报" },
+      { "siteName": "电商报" }
+    ],
+    "summary": "资生堂近期接连调整中国生产布局，七个月内三家生产基地相继变动：上海工厂将于 2026 年 12 月底停产，相关生产转移至集团其他自有工厂或交由中国本土企业代工 ...",
+    "id": "8yfJEfhBsCP",
+    "order": 1796713862660,
+    "createdAt": "2026-12-08T04:20:27.637Z",
+    "publishDate": "2026-12-08T07:11:02.660Z",
+    "title": "资生堂调整在华生产布局 将关停多家中国工厂",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-08 12:20:27",
+    "uuid": "babc77f4-cd96-4354-bc3e-d55d9a6e11c1"
+  },
+  {
     "newsArray": [{ "siteName": "微信公众号" }, { "siteName": "医药魔方" }],
     "summary": "迈威生物宣布其自主研发的 Nectin-4 ADC 药物 9MW2821（bulumtatug fuvedotin），治疗尿路上皮癌（UC）和宫颈癌（CC）的两项 III 期研究均达到主要终点，公司正推进新药上市申请前会议（pre-BLA） ...",
     "id": "8yezpJz0I11",
