@@ -1,6 +1,182 @@
 [
   {
     "newsArray": [
+      { "siteName": "雷科技" },
+      { "siteName": "格隆汇" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "TCL 披露，其已上线超 1 万个 AI Agent，全流程 AI 渗透率超 30%，培养约 2000 名 AI 人才，2026 年 Token 消耗量超过 14 万亿 ...",
+    "id": "8yzAVnazHGF",
+    "order": 1797686527211,
+    "createdAt": "2026-12-19T13:22:07.211Z",
+    "publishDate": "2026-12-19T13:22:07.211Z",
+    "title": "TCL：三年 AI 应用创造综合效益超 25 亿元，已上线超 1 万个 AI Agent",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 21:22:07",
+    "uuid": "f2da6225-f587-4727-9ba8-41a409a7fa93"
+  },
+  {
+    "newsArray": [
+      { "siteName": "华尔街见闻" },
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "人工智能产业科协首批成员单位共 47 家，覆盖算力与芯片、基础大模型与平台、机器视觉与语音、行业应用、具身智能与自动驾驶等领域 ...",
+    "id": "8yzRf1KFY1I",
+    "order": 1797686227580,
+    "createdAt": "2026-12-19T13:17:07.580Z",
+    "publishDate": "2026-12-19T13:17:07.580Z",
+    "title": "人工智能产业科协在杭州成立",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 21:17:07",
+    "uuid": "feee258f-7722-4880-9ee5-64ddd257b8eb"
+  },
+  {
+    "newsArray": [
+      { "siteName": "Odaily" },
+      { "siteName": "Odaily" },
+      { "siteName": "techflowpost.com" }
+    ],
+    "summary": "12 月 14 日，Solana 生态借贷协议 Lavarage 因内部部署工具漏洞，存储价格签名密钥的服务器遭攻击者入侵，攻击者利用密钥提交伪造价格抬高抵押品估值，获取抵押不足的贷款，转走约 3352 枚 SOL 和 72403 枚 USDC，时值约 26 万美元 ...",
+    "id": "8yzSjWSwDC4",
+    "order": 1797686227583,
+    "createdAt": "2026-12-19T13:17:07.583Z",
+    "publishDate": "2026-12-19T13:17:07.583Z",
+    "title": "Lavarage 发布安全事件复盘：攻击者利用伪造价格从 SOL 和 USDC 池借出资金",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 21:17:07",
+    "uuid": "d709e19b-45d4-4f25-9180-f4ed20b860ec"
+  },
+  {
+    "newsArray": [
+      { "siteName": "techflowpost.com" },
+      { "siteName": "theblockbeats.info" },
+      { "siteName": "Odaily" }
+    ],
+    "summary": "Odaily 星球日报讯 Anthropic 联合创始人 Sam McCandlish 发文表示，公司将从下一代 Opus 模型开始，禁止其用于大语言模型（LLM）预训练研究，相关任务将在应用中自动回退至较早版本的 Claude 模型，API 开发者可选择启用该机制，此外 Anthropic 自 Fable 5.2 以来已调整训练方式，放缓公开模型在 LLM 研究方面的能力进步 ...",
+    "id": "8yzOpdgrT6p",
+    "order": 1797684131321,
+    "createdAt": "2026-12-19T12:42:11.321Z",
+    "publishDate": "2026-12-19T12:42:11.321Z",
+    "title": "马斯克质疑 Anthropic 扩大 Claude 研究限制：可能误伤技术开发者",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 20:42:11",
+    "uuid": "ebeab613-bcb9-419b-bcc3-55175efabd7e"
+  },
+  {
+    "newsArray": [
+      { "siteName": "Odaily" },
+      { "siteName": "theblockbeats.info" },
+      { "siteName": "Odaily" }
+    ],
+    "summary": "Odaily 星球日报讯 a16z crypto 研究合伙人 Justin Thaler 发文表示，团队已推出零知识虚拟机 Jolt 的新版本 Binary Jolt ...",
+    "id": "8yz82u8RkOg",
+    "order": 1797679033077,
+    "createdAt": "2026-12-19T11:17:13.077Z",
+    "publishDate": "2026-12-19T11:17:13.077Z",
+    "title": "a16z crypto 研究合伙人：推出仅依赖哈希函数的零知识虚拟机 Binary Jolt",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 19:17:13",
+    "uuid": "c3cacc2a-ccd0-4d47-91b4-cb93c1ff7275"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "完美世界旗下 88 完美邮箱因业务调整，将于 2027 年 1 月 18 日 24 时起终止全部服务，届时网页端、App、小程序等登录渠道及收发邮件、网盘、团队协作等功能均无法使用，服务入口同步关闭 ...",
+    "id": "8yywZyEek0V",
+    "order": 1797679027647,
+    "createdAt": "2026-12-19T11:17:07.647Z",
+    "publishDate": "2026-12-19T11:17:07.647Z",
+    "title": "完美世界旗下 88 邮箱确认停服 网盘邮件数据需提前备份",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 19:17:07",
+    "uuid": "a7285eec-1a29-4d25-88ec-ca0cffc9c025"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "高通确认完成对原由 Stellantis 集团持有的自动驾驶技术公司 aiMotive 的收购，将把自动驾驶软件、仿真、数据处理及 AI 等能力并入 Snapdragon Ride 技术组合 ...",
+    "id": "8yzAsk6bF4H",
+    "order": 1797678726871,
+    "createdAt": "2026-12-19T11:12:06.871Z",
+    "publishDate": "2026-12-19T11:12:06.871Z",
+    "title": "高通收购 aiMotive 自动驾驶研发工具链获补强",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 19:12:06",
+    "uuid": "826dccfa-2ec0-4275-a91a-030f945008b1"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "2026 TCL 全球技术创新大会于 12 月 18 日在广州举行，TCL 华星与 TCL 中环分别带来面向先进封装和显示交互的多项技术展示 ...",
+    "id": "8yzArodxnWI",
+    "order": 1797678726875,
+    "createdAt": "2026-12-19T11:12:06.875Z",
+    "publishDate": "2026-12-19T11:12:06.875Z",
+    "title": "TCL 技术大会展出方形硅片、玻璃基封装载板等技术",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 19:12:06",
+    "uuid": "f6b71226-c8f5-4a5b-8254-558251412a46"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "美国最大电网运营商 PJM Interconnection 因电力供需失衡状态持续，计划对新建数据中心采取限电措施，且不排除最早在 2027 年夏季于马里兰州、华盛顿特区及弗吉尼亚州北部推行有计划的轮流停电 ...",
+    "id": "8yz45SqsvTx",
+    "order": 1797677233187,
+    "createdAt": "2026-12-19T10:47:13.187Z",
+    "publishDate": "2026-12-19T10:47:13.187Z",
+    "title": "美最大电网拟限制数据中心用电 2027 年夏或轮流停电",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 18:47:13",
+    "uuid": "6f91f7e8-1ac6-4c31-94a3-4da46f530d22"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" },
+      { "siteName": "格隆汇" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "12 月 19 日，长光卫星技术股份有限公司在吉林省航天信息产业园举行「吉星」宽幅 02C01 星出征仪式 ...",
+    "id": "8yywZisKWby",
+    "order": 1797677232505,
+    "createdAt": "2026-12-19T10:47:12.505Z",
+    "publishDate": "2026-12-19T10:47:12.505Z",
+    "title": "吉星宽幅 02C01 星将于近期在珠海附近海域发射",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-19 18:47:12",
+    "uuid": "1801d0e7-396c-4049-8a96-e8164e102b0c"
+  },
+  {
+    "newsArray": [
       { "siteName": "同花顺财经" },
       { "siteName": "华尔街见闻" },
       { "siteName": "财联社" },
