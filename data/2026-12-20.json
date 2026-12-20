@@ -1,5 +1,185 @@
 [
   {
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "summary": "游戏特效制作耗时耗力，现有生成式方案存在生成内容不可编辑、易出 Bug 等问题 ...",
+    "id": "8z0kPXITttK",
+    "order": 1797753126167,
+    "createdAt": "2026-12-20T07:52:06.167Z",
+    "publishDate": "2026-12-20T07:52:06.167Z",
+    "title": "3AGameFactory-VFX：用特效树让模型学会生成可编辑游戏特效",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 15:52:06",
+    "uuid": "83d836a1-f7cc-449b-a7f4-cd889710d268"
+  },
+  {
+    "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "格隆汇" },
+      { "siteName": "aibars.net" },
+      { "siteName": "IT 之家" },
+      { "siteName": "36Kr" },
+      { "siteName": "techflowpost.com" }
+    ],
+    "summary": "针对 Anthropic 计划限制下一代 Opus 模型用于大语言模型预训练研究的举措，源自 MIT 的 MITNC-1.0 许可证推出 ...",
+    "id": "8z0dcag5hHS",
+    "order": 1797751032582,
+    "createdAt": "2026-12-20T07:17:12.582Z",
+    "publishDate": "2026-12-20T07:17:12.582Z",
+    "title": "GitHub 现 MITNC 新许可证 明确拒绝 Anthropic 使用其代码训练 AI",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 15:17:12",
+    "uuid": "883a75d1-4f99-4c86-981a-089187d2812b"
+  },
+  {
+    "newsArray": [
+      { "siteName": "Odaily" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见，提出要加快构建适配人工智能的数据服务能力，构建面向人工智能的数据就绪服务体系，推进数据基础设施相关适应性改造，规范数据相关标准，推动人工智能就绪数据集建设与应用，提升高质量数据构建能力，构建智能体运行框架、数据管线及全流程数据沉淀机制，支撑大模型全生命周期用数与数据动态迭代应用。",
+    "id": "8z0fPRDAeEY",
+    "order": 1797751032590,
+    "createdAt": "2026-12-20T07:17:12.590Z",
+    "publishDate": "2026-12-20T07:17:12.590Z",
+    "title": "国家数据局：构建面向人工智能的数据就绪服务体系 推进数据基础设施技术标准、业务流程与服务接口等适应性改造",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 15:17:12",
+    "uuid": "d95c8988-2fec-4f61-ae2f-027f6c8334a6"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "36Kr" },
+      { "siteName": "第一财经" }
+    ],
+    "summary": "近一周，76 只个股获机构调研，其中 20 只获 10 家及以上机构关注，AI 产业链热度较高，硬件与机器人标的成调研重点 ...",
+    "id": "8z0GPwQ808d",
+    "order": 1797750726311,
+    "createdAt": "2026-12-20T07:12:06.311Z",
+    "publishDate": "2026-12-20T07:12:06.311Z",
+    "title": "机构一周调研 76 股 AI 硬件与机器人概念活跃",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 15:12:06",
+    "uuid": "4efbbeb5-723a-4f4b-a998-73567175691d"
+  },
+  {
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "techflowpost.com" },
+      { "siteName": "财联社" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见，提出强化数据可信流通利用能力，深化隐私计算、数据沙箱等公共服务平台应用，支持密态计算等技术在模型训练等环节探索应用，推进多类可信数据空间建设及互信互认，推动区块链在数据产权登记等多场景应用，有序推进数联网建设以提升多源异构数据交互能力。",
+    "id": "8z0fPe5eH84",
+    "order": 1797748931501,
+    "createdAt": "2026-12-20T06:42:11.501Z",
+    "publishDate": "2026-12-20T06:42:11.501Z",
+    "title": "国家数据局就数据基础设施建设计划征求意见，提及隐私计算、区块链应用",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 14:42:11",
+    "uuid": "faa68a1e-9c6e-46f0-9652-f4c5922a47bd"
+  },
+  {
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见，明确「十五五」时期数据基础设施建设分两阶段推进：到 2028 年为三年夯基阶段，开展试点试验，完善技术标准体系，率先覆盖重点行业领域、探索重点区域建设，夯实技术生态和应用基础 ...",
+    "id": "8z0dyegR5ZO",
+    "order": 1797748930976,
+    "createdAt": "2026-12-20T06:42:10.976Z",
+    "publishDate": "2026-12-20T06:42:10.976Z",
+    "title": "国家数据局：到 2030 年推动数据基础设施实现更广覆盖和按需互联",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 14:42:10",
+    "uuid": "a61c7714-425b-44f5-85ae-f469d8dcdc25"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "Meta 面向美国地区 Meta Ray-Ban Display 智能眼镜用户，推送 Hologram 高拟真虚拟分身抢先体验，目前仅支持 WhatsApp 视频通话，可生成高拟真二维影像替代本人出镜 ...",
+    "id": "8z0YckJFNAw",
+    "order": 1797743830057,
+    "createdAt": "2026-12-20T05:17:10.057Z",
+    "publishDate": "2026-12-20T05:17:10.057Z",
+    "title": "Meta 眼镜推送高拟真虚拟分身，WhatsApp 视频通话先行",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 13:17:10",
+    "uuid": "2769594c-bfe8-45e0-b8f5-2ec67d458350"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "美国太空探索技术公司在得克萨斯州星舰基地 2 号发射台利用机械臂完成星舰全箭堆叠，为第 16 次试飞做准备 ...",
+    "id": "8z0Ebso997A",
+    "order": 1797743826249,
+    "createdAt": "2026-12-20T05:17:06.249Z",
+    "publishDate": "2026-12-20T05:17:06.249Z",
+    "title": "星舰第 16 次试飞前完成全箭合体 两级回收方案待检验",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 13:17:06",
+    "uuid": "9f0ba600-72b9-4724-a458-822ffe067254"
+  },
+  {
+    "newsArray": [
+      { "siteName": "DoNews" },
+      { "siteName": "第一财经" },
+      { "siteName": "格隆汇" },
+      { "siteName": "澎湃新闻" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" },
+      { "siteName": "新浪科技" }
+    ],
+    "summary": "多家热门日韩代购女装网店宣称境外直邮，实际商品从山东青岛发出，当地相关公司存在造假国际物流情况，可直接出具韩国发货物流单号 ...",
+    "id": "8z0XYgQ3CC7",
+    "order": 1797742926049,
+    "createdAt": "2026-12-20T05:02:06.049Z",
+    "publishDate": "2026-12-20T05:02:06.049Z",
+    "title": "中通快递全面自查自纠，暂停涉事网点国际业务",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 13:02:06",
+    "uuid": "42620abf-4f64-432f-82eb-067b0a440ebc"
+  },
+  {
+    "newsArray": [
+      { "siteName": "华尔街见闻" },
+      { "siteName": "第一财经" },
+      { "siteName": "新浪科技" },
+      { "siteName": "财联社" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "格隆汇" },
+      { "siteName": "新浪科技" }
+    ],
+    "summary": "中央财办分管日常工作的副主任、中央农办主任韩文秀在第 18 届中国经济年会上表示，要制定实施以高质量发展促进居民增收的政策措施，提高劳动报酬和居民收入「两个比重」 ...",
+    "id": "8z0Wpg6Iah3",
+    "order": 1797742026447,
+    "createdAt": "2026-12-20T04:47:06.447Z",
+    "publishDate": "2026-12-20T04:47:06.447Z",
+    "title": "韩文秀：制定实施以高质量发展促进居民增收政策措施",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 12:47:06",
+    "uuid": "33d2e644-e00f-48dc-9781-fcbc8af34d82"
+  },
+  {
     "newsArray": [
       { "siteName": "IT 之家" },
       { "siteName": "36Kr" },
