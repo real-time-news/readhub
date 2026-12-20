@@ -1,6 +1,75 @@
 [
   {
     "newsArray": [
+      { "siteName": "IT 之家" },
+      { "siteName": "36Kr" },
+      { "siteName": "格隆汇" }
+    ],
+    "summary": "比亚迪集团品牌及公关处总经理李云飞发文称，比亚迪 Ti7 也就是方程豹钛 7，将于明年 2 月中旬在澳洲上市。目前 Ti7 的全球销量已经接近 40 万台。",
+    "id": "8z0IXvQNJkR",
+    "order": 1797732125871,
+    "createdAt": "2026-12-20T02:02:05.871Z",
+    "publishDate": "2026-12-20T02:02:05.871Z",
+    "title": "比亚迪李云飞：Ti7 将于明年 2 月中旬在澳洲上市",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 10:02:05",
+    "uuid": "56748404-b7a0-4428-a5af-c9e67d06e34f"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "2026 年 12 月，General Reasoning 推出复古风格 AI 聊天演示应用 ChatY2K，背后是知识截止至 1999 年底的 200 亿参数模型 Relic-Y2K-20B-Chat，属 Relic 系列 ...",
+    "id": "8z0B2OrE18V",
+    "order": 1797729125954,
+    "createdAt": "2026-12-20T01:12:05.954Z",
+    "publishDate": "2026-12-20T01:12:05.954Z",
+    "title": "复古 AI 聊天应用 ChatY2K 发布 知识停在 1999 年",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 09:12:05",
+    "uuid": "8f418654-636b-4734-bc9d-a16700f9cebc"
+  },
+  {
+    "newsArray": [
+      { "siteName": "techflowpost.com" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "12 月 20 日，美国在线券商 Robinhood 推出智能体交易服务，用户可通过其 Muse 连接器及 ChatGPT、Grok Bot 插件，将 AI 智能体接入交易服务器，用于资产研究、投资组合分析及提出或执行交易 ...",
+    "id": "8z0Cp6SVZ39",
+    "order": 1797727326254,
+    "createdAt": "2026-12-20T00:42:06.254Z",
+    "publishDate": "2026-12-20T00:42:06.254Z",
+    "title": "Robinhood 推出智能体交易服务，接入 ChatGPT 等平台",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 08:42:06",
+    "uuid": "aefb87d8-4e2f-4ad2-b3ac-24fb23cde38e"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "美国《新闻周刊》在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控其未经授权将自身新闻作品用于大语言模型训练，这是新闻机构首次就 AI 训练问题发起集体诉讼，要求按每篇涉案作品最高 15 万美元赔偿 ...",
+    "id": "8z0CT2i3i32",
+    "order": 1797727326254,
+    "createdAt": "2026-12-20T00:42:06.254Z",
+    "publishDate": "2026-12-20T00:42:06.254Z",
+    "title": "新闻周刊拟对 OpenAI 提集体诉讼 每篇文章最高索赔 15 万美元",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-20 08:42:06",
+    "uuid": "fa105f67-d3a0-4423-9a56-1b7a50ad2c06"
+  },
+  {
+    "newsArray": [
       { "siteName": "央视新闻" },
       { "siteName": "IT 之家" },
       { "siteName": "央视新闻" }
