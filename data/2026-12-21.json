@@ -1,1 +1,70 @@
-[]
+[
+  {
+    "newsArray": [
+      { "siteName": "theblockbeats.info" },
+      { "siteName": "techflowpost.com" },
+      { "siteName": "Odaily" }
+    ],
+    "summary": "12 月 21 日，区块链安全公司监测发现，DexFi 在 Base、Arbitrum 和 Robinhood Chain 三条链上正遭受攻击 ...",
+    "id": "8z1i5AmwjVw",
+    "order": 1797811926867,
+    "createdAt": "2026-12-21T00:12:06.867Z",
+    "publishDate": "2026-12-21T00:12:06.867Z",
+    "title": "Blockaid：DexFi 用户金库遭攻击，涉及三条链",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 08:12:06",
+    "uuid": "991ae1b8-e484-4880-bafc-4aa27a1fab48"
+  },
+  {
+    "newsArray": [
+      { "siteName": "DoNews" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "OpenAI 发布预印本论文，声称证明了千禧年大奖难题之一的 BSD 猜想中关于秩的猜想，适用于有理数域上所有椭圆曲线，相关论文出自其未公开的内部 AI 模型 ...",
+    "id": "8z0PKuWKVjP",
+    "order": 1797811326778,
+    "createdAt": "2026-12-21T00:02:06.778Z",
+    "publishDate": "2026-12-21T00:02:06.778Z",
+    "title": "OpenAI 发布预印本论文声称证明 BSD 猜想秩的部分",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 08:02:06",
+    "uuid": "f5cfe5e3-6052-4fdc-8d9c-c8da47845713"
+  },
+  {
+    "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "格隆汇" }
+    ],
+    "summary": "芯天下拟在香港首次公开募股，发售约 1380 万股股份，招股价区间为每股 34.4 港元至 51.4 港元，若不计超额配售权，拟募资不超过 7.09 亿港元，预计 12 月 30 日挂牌上市，广发证券和中信证券为联席保荐人。",
+    "id": "8z1qfCEtA0V",
+    "order": 1797811026965,
+    "createdAt": "2026-12-20T23:57:06.965Z",
+    "publishDate": "2026-12-20T23:57:06.965Z",
+    "title": "存储芯片厂商芯天下香港 IPO 拟募资不超过 7.09 亿港元",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 07:57:06",
+    "uuid": "fc39fa81-ad00-4d66-a0f6-9aba67ed00af"
+  },
+  {
+    "newsArray": [
+      { "siteName": "量子位" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "华为盘古团队升级昇腾生态算子库，重写 Indexer、SFA、mHC 三大核心算子，优化覆盖多代昇腾硬件。升级后算子在 Atlas A3、昇腾 950 上均实现显著加速 ...",
+    "id": "8z0qUvw6RL2",
+    "order": 1797810427646,
+    "createdAt": "2026-12-20T23:47:07.646Z",
+    "publishDate": "2026-12-20T23:47:07.646Z",
+    "title": "盘古团队升级算子库 昇腾多代芯片获得开源提速方案",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 07:47:07",
+    "uuid": "cc120a60-23b5-41f6-8b6f-356d2fff7821"
+  }
+]
