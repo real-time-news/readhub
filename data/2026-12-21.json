@@ -1,6 +1,188 @@
 [
   {
     "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "*ST 美芝（002856.SZ）公告，公司与产业投资人及 14 家财务投资人签署投资协议，投资人捐赠条件已成就，其缴纳的履约保证金中合计 1.999999658 亿元将无偿捐赠给公司 ...",
+    "id": "8z2lSvIZk8x",
+    "order": 1797859332179,
+    "createdAt": "2026-12-21T13:22:12.179Z",
+    "publishDate": "2026-12-21T13:22:12.179Z",
+    "title": "*ST 美芝：获投资人合计近 2 亿元现金捐赠",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 21:22:12",
+    "uuid": "404a7166-b134-45ee-aa31-7aa220f487b6"
+  },
+  {
+    "newsArray": [
+      { "siteName": "挖贝网" },
+      { "siteName": "36Kr" },
+      { "siteName": "第一财经" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "ST 易购（002024.SZ）公告，拟以自有资金通过集中竞价方式回购公司股份，回购资金总额不低于 1.5 亿元且不超过 2.5 亿元，回购价格不超过 1.56 元/股 ...",
+    "id": "8z2muKGp22y",
+    "order": 1797859332303,
+    "createdAt": "2026-12-21T13:22:12.303Z",
+    "publishDate": "2026-12-21T13:22:12.303Z",
+    "title": "ST 易购：拟 1.5 亿元至 2.5 亿元回购公司股份",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 21:22:12",
+    "uuid": "0cc9a9f1-8437-4f7c-b2c4-1b8d834aebe1"
+  },
+  {
+    "newsArray": [
+      { "siteName": "Odaily" },
+      { "siteName": "techflowpost.com" },
+      { "siteName": "theblockbeats.info" }
+    ],
+    "summary": "以太坊开发者计划暂停针对为区块链冲突版本投票的验证者的罚没处罚，以应对量子攻击风险，该措施拟从 Glamsterdam 升级开始实施，目前仍待正式确认 ...",
+    "id": "8z2mZYYP3qQ",
+    "order": 1797859331569,
+    "createdAt": "2026-12-21T13:22:11.569Z",
+    "publishDate": "2026-12-21T13:22:11.569Z",
+    "title": "以太坊拟暂停冲突投票罚没 防范量子攻击误罚验证者",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 21:22:11",
+    "uuid": "a8573ce4-20e6-47f9-8494-a0ba8fef834e"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" },
+      { "siteName": "maomu.com" }
+    ],
+    "summary": "华为 WATCH GT 6 系列迎来鸿蒙 HarmonyOS 7 升级，健康监测能力进一步扩充。女性健康新增卵巢功能评估与多囊卵巢风险评估，操作便捷 ...",
+    "id": "8z2g8WbrkN2",
+    "order": 1797858731908,
+    "createdAt": "2026-12-21T13:12:11.908Z",
+    "publishDate": "2026-12-21T13:12:11.908Z",
+    "title": "华为 WATCH GT 6 系列迎鸿蒙 7 升级 支持心脏与女性健康评估",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 21:12:11",
+    "uuid": "8694a7af-e8b6-4d46-98b7-e79685a463fb"
+  },
+  {
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "第一财经" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" },
+      { "siteName": "新浪科技" },
+      { "siteName": "36Kr" },
+      { "siteName": "界面" }
+    ],
+    "summary": "天铁科技（300587.SZ）发布公告，公司控股股东、实际控制人许吉锭收到刑事判决书，其因操纵证券市场罪被判处有期徒刑三年，缓刑四年，并处罚金 290 万元 ...",
+    "id": "8z2kmyDsWCg",
+    "order": 1797857532355,
+    "createdAt": "2026-12-21T12:52:12.355Z",
+    "publishDate": "2026-12-21T12:52:12.355Z",
+    "title": "天铁科技：实控人许吉锭因操纵证券市场罪获有期徒刑三年缓刑四年",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 20:52:12",
+    "uuid": "0e734f62-52bd-4351-a358-7e4e55652e0f"
+  },
+  {
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "IT 之家" },
+      { "siteName": "ITBear科技资讯" }
+    ],
+    "summary": "我国首批 34 个智能气象站已顺利完成业务切换，正式投入业务运行。切换过程平稳有序，不到五分钟省级、国家级数据传输即恢复正常，地面观测、辐射、气溶胶等各类观测资料全部正常传输，各环节衔接顺畅 ...",
+    "id": "8z2j1JLhoxy",
+    "order": 1797857531885,
+    "createdAt": "2026-12-21T12:52:11.885Z",
+    "publishDate": "2026-12-21T12:52:11.885Z",
+    "title": "我国首批智能气象站投入业务运行",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 20:52:11",
+    "uuid": "be461859-c2fb-4d07-b248-b4107728d6b5"
+  },
+  {
+    "newsArray": [
+      { "siteName": "虎嗅网" },
+      { "siteName": "IT 之家" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "半导体硅片供应商环球晶董事长徐秀兰表示，市场需求比预期强劲，2027 年包括 12 吋、8 吋和 6 吋等各尺寸产能都已售罄，为应对原料与电价上涨带来的成本升高，公司已调涨 2027 年产品售价 ...",
+    "id": "8z2RSN92Lno",
+    "order": 1797856631293,
+    "createdAt": "2026-12-21T12:37:11.293Z",
+    "publishDate": "2026-12-21T12:37:11.293Z",
+    "title": "半导体硅片供应商环球晶：2027 年各尺寸产能均已售罄且已涨价「情况相当罕见」",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 20:37:11",
+    "uuid": "10d5093f-c8a3-4afc-93d6-8aedf826609e"
+  },
+  {
+    "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" }
+    ],
+    "summary": "日本计划在 2027 财年预算草案中安排约 1.9 万亿日元扶持资金，面向先进芯片和人工智能模型领域的 Rapidus 与 Noetra 两家机构 ...",
+    "id": "8z2WptzwVzj",
+    "order": 1797856626700,
+    "createdAt": "2026-12-21T12:37:06.700Z",
+    "publishDate": "2026-12-21T12:37:06.700Z",
+    "title": "日本拟编列约 1.9 万亿日元预算 扶持先进芯片及 AI 模型研发",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 20:37:06",
+    "uuid": "7d66d579-333b-43fd-b27d-a9a6b97db603"
+  },
+  {
+    "newsArray": [
+      { "siteName": "同花顺财经" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "葛兰素史克宣布，科园信海（北京）医疗用品贸易有限公司将成为其旗下包括欣安立适® 在内疫苗产品在中国大陆的进口和分销合作伙伴，葛兰素史克直接负责相关产品的市场推广工作 ...",
+    "id": "8z2iblgTYab",
+    "order": 1797856326838,
+    "createdAt": "2026-12-21T12:32:06.838Z",
+    "publishDate": "2026-12-21T12:32:06.838Z",
+    "title": "葛兰素史克宣布调整在华疫苗经销合作安排",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 20:32:06",
+    "uuid": "4923f694-87fc-4a02-ac5a-a6af0f0ed82e"
+  },
+  {
+    "newsArray": [
+      { "siteName": "IT 之家" },
+      { "siteName": "maomu.com" },
+      { "siteName": "快科技" }
+    ],
+    "summary": "英特尔披露 Crescent Island GPU 细节，该产品最高配备 32 个 Xe3P 核心、512GB 显存，选用 LPDDR5X 内存以降低成本，计划 2027 年初进行产能爬坡 ...",
+    "id": "8z2cBpvdqgT",
+    "order": 1797856032827,
+    "createdAt": "2026-12-21T12:27:12.827Z",
+    "publishDate": "2026-12-21T12:27:12.827Z",
+    "title": "英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-21 20:27:12",
+    "uuid": "f1031efa-580f-4b23-ac29-eeb507fa29df"
+  },
+  {
+    "newsArray": [
       { "siteName": "ITBear科技资讯" },
       { "siteName": "ITBear科技资讯" },
       { "siteName": "ITBear科技资讯" },
