@@ -1,6 +1,189 @@
 [
   {
     "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "上海黄金交易所公布 2027 年度相关品种交易手续费率安排，有效期为 2027 年全年。主板黄金现货实盘合约手续费率为万分之二点七五，免收白银 Ag99.99 合约手续费 ...",
+    "id": "8z4AerSLR6U",
+    "order": 1797932232157,
+    "createdAt": "2026-12-22T09:37:12.157Z",
+    "publishDate": "2026-12-22T09:37:12.157Z",
+    "title": "上海黄金交易所发布关于 2027 年度相关品种交易手续费率的通知",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:37:12",
+    "uuid": "7d512c51-0cd9-4b3c-92b9-5a05a0e8d74a"
+  },
+  {
+    "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "界面" },
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "第一财经" },
+      { "siteName": "新浪科技" },
+      { "siteName": "新浪科技" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "国家发改委新出台多项政策举措，鼓励民营企业参与国家重大项目建设 ...",
+    "id": "8z4AjGrBHg2",
+    "order": 1797932227664,
+    "createdAt": "2026-12-22T09:37:07.664Z",
+    "publishDate": "2026-12-22T09:37:07.664Z",
+    "title": "国家发改委：多项政策举措出台 鼓励民营企业参与国家重大项目建设",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:37:07",
+    "uuid": "32606ec9-5e59-4040-b244-8c2ba5a10890"
+  },
+  {
+    "newsArray": [
+      { "siteName": "AMZ123" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "美国商务部对进口自加拿大和墨西哥的厢式半挂车及其组件作出反倾销与反补贴终裁 ...",
+    "id": "8z47nI0SoWu",
+    "order": 1797931927043,
+    "createdAt": "2026-12-22T09:32:07.043Z",
+    "publishDate": "2026-12-22T09:32:07.043Z",
+    "title": "美国对加墨厢式半挂车作出双反终裁，认定不存在涉华跨国补贴",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:32:07",
+    "uuid": "6cfbc335-e9f2-4b70-a961-1669d6e2b1c3"
+  },
+  {
+    "newsArray": [
+      { "siteName": "新浪科技" },
+      { "siteName": "财联社" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "君亭酒店（301073.SZ）公告，公司收到控股股东吴启元通知，其筹划的公司控制权变更事项因交易对方未就相关事项达成预期进度，经慎重考虑并友好协商，交易双方决定终止本次筹划 ...",
+    "id": "8z49FnugJy0",
+    "order": 1797931027575,
+    "createdAt": "2026-12-22T09:17:07.575Z",
+    "publishDate": "2026-12-22T09:17:07.575Z",
+    "title": "君亭酒店：终止筹划控制权变更事项 股票复牌",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:17:07",
+    "uuid": "286dc33f-2ebc-4279-8fe3-c7a5aa1ab06c"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "快科技" }
+    ],
+    "summary": "OpenAI 推出邀请制合作计划 Voyager，公布首款模型 GPT-Ada，面向少数企业和研究机构开放，同时公开机器人操作演示 ...",
+    "id": "8z40LNgzSoE",
+    "order": 1797930732210,
+    "createdAt": "2026-12-22T09:12:12.210Z",
+    "publishDate": "2026-12-22T09:12:12.210Z",
+    "title": "OpenAI 公布 GPT-Ada 及机器人弹琴、家务等操作演示",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:12:12",
+    "uuid": "deabe6e0-c79a-433f-8a86-acb0b9221a85"
+  },
+  {
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "Epic Games 首席运营官丹尼尔・沃格尔借助 OpenAI 的 GPT-Ada 模型，耗时一个周末，以马尔代夫为原型，在虚幻引擎 5.9 上搭建了代码实时生成的虚拟城市项目，接入 metaHuman 技术 ...",
+    "id": "8z47ntp5Uvy",
+    "order": 1797930726998,
+    "createdAt": "2026-12-22T09:12:06.998Z",
+    "publishDate": "2026-12-22T09:12:06.998Z",
+    "title": "Epic 高管借 GPT-Ada 周末生成虚拟马尔代夫城市",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:12:06",
+    "uuid": "ca8a16d9-fcbb-49b8-8d94-f5b990f2253e"
+  },
+  {
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "淮河能源下属淮南洛河发电公司建设的洛河电厂四期 2×1000MW 超超临界燃煤发电项目，两台机组分别于 11 月 19 日、12 月 22 日完成 168 小时满负荷试运行，转入商业化运营 ...",
+    "id": "8z47nNqeyVH",
+    "order": 1797930428305,
+    "createdAt": "2026-12-22T09:07:08.305Z",
+    "publishDate": "2026-12-22T09:07:08.305Z",
+    "title": "淮河能源：洛河电厂四期煤电项目通过 168 小时试运行",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:07:08",
+    "uuid": "df8328f6-0876-4b83-ae16-2a530054ce1c"
+  },
+  {
+    "newsArray": [
+      { "siteName": "IT 之家" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "阿斯麦就美国众议院通过包含 MATCH 法案等在内的《2026 年出口管制现代化法案》作出回应，称正评估法案对客户的影响，投票暂不直接影响公司运营 ...",
+    "id": "8z46mAC5mXY",
+    "order": 1797930428306,
+    "createdAt": "2026-12-22T09:07:08.306Z",
+    "publishDate": "2026-12-22T09:07:08.306Z",
+    "title": "ASML 就美国 MATCH 法案发声明：暂不会影响运营，2027 年 DUV 产能仍将提升 30%",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:07:08",
+    "uuid": "18bc9015-4f13-4d0f-ac70-4bfda50b667c"
+  },
+  {
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "第一财经" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "中熔电气的电流传感器产线已建成投产，目前已进入量产阶段，相关产品的收入将纳入电力熔断器收入统计口径。",
+    "id": "8z49ErHNZ7c",
+    "order": 1797930132070,
+    "createdAt": "2026-12-22T09:02:12.070Z",
+    "publishDate": "2026-12-22T09:02:12.070Z",
+    "title": "中熔电气：电流传感器产线投产 目前进入量产阶段",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:02:12",
+    "uuid": "0939e5c3-5af8-4fdb-a89b-97465c5b221d"
+  },
+  {
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" },
+      { "siteName": "36Kr" }
+    ],
+    "summary": "永杰新材 (603271.SH) 公告，公司董事长沈建国提议回购公司股份，回购金额不低于 5000 万元、不超过 1 亿元，回购的股份将用于员工持股计划或股权激励 ...",
+    "id": "8z49E4IipbE",
+    "order": 1797930126975,
+    "createdAt": "2026-12-22T09:02:06.975Z",
+    "publishDate": "2026-12-22T09:02:06.975Z",
+    "title": "永杰新材：董事长提议回购 5000 万元至 1 亿元股份",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-22 17:02:06",
+    "uuid": "e5e2d087-467a-4380-a1b4-b16d235ccf94"
+  },
+  {
+    "newsArray": [
       { "siteName": "虎嗅网" },
       { "siteName": "财经网" },
       { "siteName": "36Kr" }
