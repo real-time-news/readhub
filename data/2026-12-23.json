@@ -1,6 +1,112 @@
 [
   {
     "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "同花顺财经" }
+    ],
+    "summary": "美国金融业监管局对富途清算处以 1000 万美元罚款，处罚原因是富途清算存在监督失职以及交易操纵的违规行为。",
+    "id": "8z4b6FeyGex",
+    "order": 1797975127137,
+    "createdAt": "2026-12-22T21:32:07.137Z",
+    "publishDate": "2026-12-22T21:32:07.137Z",
+    "title": "美国金融业监管局：对富途清算处以 1000 万美元罚款",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-23 05:32:07",
+    "uuid": "f119f273-0d08-4012-a261-1e4899fc9b32"
+  },
+  {
+    "newsArray": [
+      { "siteName": "同花顺财经" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "Brookfield 将与谷歌存在关联的美国宾夕法尼亚州发电设施以 30 亿美元的价格出售，该发电设施由 ArcLight 资本合伙进行管理。",
+    "id": "8z506gYOCQN",
+    "order": 1797974828501,
+    "createdAt": "2026-12-22T21:27:08.501Z",
+    "publishDate": "2026-12-22T21:27:08.501Z",
+    "title": "布鲁克菲尔德以 30 亿美元出售与谷歌关联的宾州发电设施",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-23 05:27:08",
+    "uuid": "2b90c416-188a-4f1d-a8a8-ca2de8710b93"
+  },
+  {
+    "newsArray": [
+      { "siteName": "华尔街见闻" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "summary": "美国银行 CEO 布莱恩・莫伊尼汉表示，该行目前每季度用于防范网络攻击的支出，较两个季度前增加了 2 亿美元 ...",
+    "id": "8z4logjlSP9",
+    "order": 1797974228056,
+    "createdAt": "2026-12-22T21:17:08.056Z",
+    "publishDate": "2026-12-22T21:17:08.056Z",
+    "title": "美银 CEO：季度 AI 网络安全防御支出增加 2 亿美元",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-23 05:17:08",
+    "uuid": "5834830a-3be4-47d1-8b6f-b3d117179f06"
+  },
+  {
+    "newsArray": [
+      { "siteName": "9to5Mac" },
+      { "siteName": "快科技" },
+      { "siteName": "IT 之家" }
+    ],
+    "summary": "苹果按韩国政府要求在官网发布声明，说明 App Store 相关行为违反韩国《电信事业法》 ...",
+    "id": "8z4boPRVoZO",
+    "order": 1797972428783,
+    "createdAt": "2026-12-22T20:47:08.783Z",
+    "publishDate": "2026-12-22T20:47:08.783Z",
+    "title": "苹果按韩国要求在官网公告 App Store 违反韩法律",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-23 04:47:08",
+    "uuid": "b8c33103-92c0-4d8e-9992-38d4ec2a6762"
+  },
+  {
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "OpenAI" },
+      { "siteName": "华尔街见闻" }
+    ],
+    "summary": "OpenAI 发布关于安全案件处理方式的更新，此次更新围绕安全案件的处理流程、判定标准、响应机制等相关环节展开调整优化，旨在进一步提升安全案件处理的规范性、高效性与公正性，更好地应对各类安全相关问题，保障平台及用户的相关权益，强化自身在安全治理层面的能力与水平。",
+    "id": "8z4tJewspCC",
+    "order": 1797970115048,
+    "createdAt": "2026-12-22T20:02:07.802Z",
+    "publishDate": "2026-12-22T20:08:35.048Z",
+    "title": "OpenAI 发布关于安全案件处理方式的更新",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-23 04:02:07",
+    "uuid": "eca70ad3-e719-40d0-a41d-781d493852a6"
+  },
+  {
+    "newsArray": [
+      { "siteName": "财联社" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "虎嗅网" },
+      { "siteName": "格隆汇" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "华尔街见闻" }
+    ],
+    "summary": "SpaceX「星舰」飞船 22 日返回得克萨斯州发射基地，被发射塔机械臂捕获回收，完成第 16 次试飞任务 ...",
+    "id": "8z3awzLYHGS",
+    "order": 1797969428064,
+    "createdAt": "2026-12-22T19:57:08.064Z",
+    "publishDate": "2026-12-22T19:57:08.064Z",
+    "title": "SpaceX 首次在同一次任务中实现两级完整回收",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-23 03:57:08",
+    "uuid": "9a1d97e6-38f3-441c-9abf-6039957bfdfc"
+  },
+  {
+    "newsArray": [
       { "siteName": "快科技" },
       { "siteName": "theblockbeats.info" },
       { "siteName": "techflowpost.com" }
