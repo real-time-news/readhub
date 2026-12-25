@@ -1,6 +1,85 @@
 [
   {
     "newsArray": [
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" },
+      { "siteName": "新浪科技" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "每经网" },
+      { "siteName": "新浪科技" },
+      { "siteName": "央视新闻" }
+    ],
+    "summary": "京冀首条跨省域地铁北京地铁 22 号线（红庙—平谷）于 12 月 26 日首班车起正式通车运营 ...",
+    "id": "8z9YlmBiJGn",
+    "order": 1798236131933,
+    "createdAt": "2026-12-25T22:02:11.933Z",
+    "publishDate": "2026-12-25T22:02:11.933Z",
+    "title": "京冀首条跨省域地铁正式通车",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-26 06:02:11",
+    "uuid": "20e1c8cc-9395-4df1-b3fa-1f5d9d6ad07a"
+  },
+  {
+    "newsArray": [{ "siteName": "微信公众号" }, { "siteName": "maomu.com" }],
+    "summary": "中国科学院工业人工智能研究所徐凯研究员带领的物理智能团队（The PAI Lab），联合国防科技大学等多家单位，共同提出了 CoLa-WAM ...",
+    "id": "8z8yJ5jI9IM",
+    "order": 1798237056794,
+    "createdAt": "2026-12-25T22:02:06.756Z",
+    "publishDate": "2026-12-25T22:17:36.794Z",
+    "title": "中科院、国防科大等联合提出实时世界动作模型 CoLa-WAM",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-26 06:02:06",
+    "uuid": "e1f067d6-11ce-452b-9683-49eed759d065"
+  },
+  {
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "summary": "英伟达拟以 129.3 亿美元全资收购开源 AI 平台 Hugging Face，虽多次承诺保持平台开放中立，不强制使用自家算力，仍引发开发者与监管担忧 ...",
+    "id": "8zA0xWghgut",
+    "order": 1798235526702,
+    "createdAt": "2026-12-25T21:52:06.702Z",
+    "publishDate": "2026-12-25T21:52:06.702Z",
+    "title": "英伟达拟 129 亿美元收购 Hugging Face 开发者存担忧",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-26 05:52:06",
+    "uuid": "08c2af3b-4084-4116-b50b-274ce79ca642"
+  },
+  {
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "summary": "1998 年的池晓威与 2001 年的张雨泽联合创办聚焦具身基座模型的莫刻机器人，成立不到八个月完成三轮数亿元融资 ...",
+    "id": "8zA0xawP2kq",
+    "order": 1798235227953,
+    "createdAt": "2026-12-25T21:47:07.953Z",
+    "publishDate": "2026-12-25T21:47:07.953Z",
+    "title": "莫刻机器人半年完成三轮数亿元融资 研发具身模型",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-26 05:47:07",
+    "uuid": "2518a558-cb00-4f2f-b639-6cb7af491012"
+  },
+  {
+    "newsArray": [
+      { "siteName": "新浪科技" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" },
+      { "siteName": "华尔街见闻" }
+    ],
+    "summary": "《Entrepreneur》杂志出版商 Entrepreneur Media 在与 Meta 的版权诉讼中，披露了 Meta 一份新闻授权合同的部分条款 ...",
+    "id": "8z9oSFDuiQH",
+    "order": 1798237122892,
+    "createdAt": "2026-12-25T20:22:08.641Z",
+    "publishDate": "2026-12-25T22:18:42.892Z",
+    "title": "Meta 每年向一家未具名媒体支付 1559 万美元新闻授权费",
+    "type": "topic",
+    "up": false,
+    "date": "2026-12-26 04:22:08",
+    "uuid": "70da7e2d-2b09-4c19-a892-c372b602a9ca"
+  },
+  {
+    "newsArray": [
       { "siteName": "财联社" },
       { "siteName": "格隆汇" },
       { "siteName": "同花顺财经" }
