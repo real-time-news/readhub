@@ -1,5 +1,83 @@
 [
   {
+    "id": "8zDScx0Wp3g",
+    "title": "信达生物：依莫芙普 -α 注射液新药上市申请获国家药监局受理",
+    "summary": "信达生物发布自愿公告，其依莫芙普 -α 注射液的新药上市申请获国家药品监督管理局药品审评中心受理，该药物拟用于治疗新生血管年龄相关黄斑变性。",
+    "createdAt": "2026-12-27T23:57:12.223Z",
+    "publishDate": "2026-12-27T23:57:12.223Z",
+    "order": 1798415832223,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "date": "2026-12-28 07:57:12",
+    "uuid": "d1df4d4d-e6a9-44f5-823e-1cb1ed13e6eb"
+  },
+  {
+    "id": "8zDOLATmi1Y",
+    "title": "私募 MOM 备案重启 中长期资金入市渠道进一步拓宽",
+    "summary": "时隔逾一年，私募 MOM（管理人中管理人）产品新增备案重启。4 只私募 MOM 产品近期集中完成备案，涉及华鑫证券、上海证券、国金资管等 3 家机构 ...",
+    "createdAt": "2026-12-27T23:27:13.113Z",
+    "publishDate": "2026-12-27T23:27:13.113Z",
+    "order": 1798414033113,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "新浪科技" },
+      { "siteName": "第一财经" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "财联社" },
+      { "siteName": "同花顺财经" }
+    ],
+    "date": "2026-12-28 07:27:13",
+    "uuid": "a41bef5b-d9dc-46b6-848e-dc6ba8e7d8f9"
+  },
+  {
+    "id": "8zCeFsO4wiS",
+    "title": "为检验 AI 的科研能力，科学家创造了 22 个「虚拟宇宙」",
+    "summary": "为检验 AI 的原创科学发现能力，研究人员构建了 22 个物理规律各异的虚拟宇宙，通过 DiscoverPhysics 系统评测 16 款大语言模型 ...",
+    "createdAt": "2026-12-27T22:57:12.695Z",
+    "publishDate": "2026-12-27T22:57:12.695Z",
+    "order": 1798412232695,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "微信公众号" },
+      { "siteName": "麻省理工科技评论" }
+    ],
+    "date": "2026-12-28 06:57:12",
+    "uuid": "7de1be69-8053-444a-9b50-176acde84dc6"
+  },
+  {
+    "id": "8zDP3MPS7wK",
+    "title": "清华联合流形空间推出具身基础模型 Phycoder",
+    "summary": "清华大学联合流形空间等团队推出基于 Qwen3.8-27B 的具身基础模型 Phycoder 及强化学习框架 SPARK，无需专家示范与外接三维感知工具，以不足 PEAR 十分之一的训练算力实现更高成功率，标准评测超 GPT-6 Astra，在环境扰动、跨本体等测试中展现强泛化能力，为通用大模型高效习得物理行动能力提供新路径。",
+    "createdAt": "2026-12-27T22:47:08.323Z",
+    "publishDate": "2026-12-27T22:47:08.323Z",
+    "order": 1798411628323,
+    "type": "topic",
+    "up": false,
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "date": "2026-12-28 06:47:08",
+    "uuid": "dec08dae-9f7f-443b-b353-b71e62f6de04"
+  },
+  {
+    "id": "8zDP3IVbt7K",
+    "title": "研究提出 R³-OPD 方法 多模态 OPD 提速 11.5 倍性能反超在线蒸馏",
+    "summary": "针对端侧多模态小模型在线在策略蒸馏算力开销大的问题，西安交大与腾讯天衍实验室等团队提出 R³-OPD 离线视觉在策略蒸馏方法 ...",
+    "createdAt": "2026-12-27T22:47:08.342Z",
+    "publishDate": "2026-12-27T22:47:08.342Z",
+    "order": 1798411628342,
+    "type": "topic",
+    "up": false,
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "date": "2026-12-28 06:47:08",
+    "uuid": "09e5dde5-831a-4cda-9bc3-25d9371b7c3d"
+  },
+  {
     "id": "8zCtG8GPI2T",
     "title": "Google 为 Gemini 推出密码学安全防护措施",
     "summary": "Google DeepMind 宣布为 Gemini Carbon 和 Neon 模型推出密码学安全防护措施，防止模型被用于削弱广泛使用的密码技术，还计划更新生成式 AI 禁止使用政策，进一步明确相关限制 ...",
