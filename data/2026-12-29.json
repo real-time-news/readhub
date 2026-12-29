@@ -1,5 +1,179 @@
 [
   {
+    "id": "8zG5uyhT0bn",
+    "title": "RTX 40 部分显卡可解锁隐藏 SM 最多增 512 核心",
+    "summary": "开源工具 nv-uefi-unlocker 原本用于解除英伟达 RTX 20、30、40 系列显卡部分 AI 算力限制，现可在 Ada Lovelace 架构 GPU 上启用被屏蔽的流式多处理器，增加 CUDA 核心 ...",
+    "createdAt": "2026-12-29T15:42:11.302Z",
+    "publishDate": "2026-12-29T15:42:11.302Z",
+    "order": 1798558931302,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "date": "2026-12-29 23:42:11",
+    "uuid": "2b8889e6-789a-433c-90de-408b1f1c00ad"
+  },
+  {
+    "id": "8zG7LxCTcA8",
+    "title": "Steam 2027 上半年日程出炉 新品节定档 6 月回归",
+    "summary": "Valve 披露 2027 年上半年 Steam 活动日历，此前取消的 6 月新品节重启，定于 6 月 15 日至 22 日举办，开发者报名截止 4 月 26 日，参展需有试玩版且发售日在 6 月 21 日后，每款游戏仅能参加一次新品节 ...",
+    "createdAt": "2026-12-29T15:42:11.326Z",
+    "publishDate": "2026-12-29T15:42:11.326Z",
+    "order": 1798558931326,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "date": "2026-12-29 23:42:11",
+    "uuid": "e43a4b28-ebac-4fc3-bce4-9f512fef9c16"
+  },
+  {
+    "id": "8zGCR1m4THX",
+    "title": "字节跳动发布 SeedWorld 世界模型，已面向受邀企业开放预览",
+    "summary": "字节跳动正式发布 SeedWorld 世界模型，该模型具备高真实感画面呈现、物理推演以及多模态视听生成等能力 ...",
+    "createdAt": "2026-12-29T15:27:12.288Z",
+    "publishDate": "2026-12-29T15:27:12.288Z",
+    "order": 1798558032288,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "Odaily" },
+      { "siteName": "格隆汇" },
+      { "siteName": "IT 之家" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "maomu.com" },
+      { "siteName": "DoNews" },
+      { "siteName": "theblockbeats.info" }
+    ],
+    "date": "2026-12-29 23:27:12",
+    "uuid": "6f878d7f-735d-42e9-a29b-2caa17d9c570"
+  },
+  {
+    "id": "8zG7M13CGYP",
+    "title": "谷歌 Gemini 测试端侧离线对话 可下载 2.6GB 本地模型",
+    "summary": "谷歌正在为 Gemini 测试端侧离线对话能力，用户可下载约 2.6GB 的 Gemma 4 本地模型，下载完成后设备无网络也能延续此前对话，还可在云端与端侧模型间切换 ...",
+    "createdAt": "2026-12-29T15:22:08.536Z",
+    "publishDate": "2026-12-29T15:22:08.536Z",
+    "order": 1798557728536,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "maomu.com" },
+      { "siteName": "IT 之家" }
+    ],
+    "date": "2026-12-29 23:22:08",
+    "uuid": "7734527d-5206-4f65-b330-3f5257202941"
+  },
+  {
+    "id": "8zFzVuderwc",
+    "title": "iQOO 16 登场，2K 与全局 165Hz 高刷可同步开启",
+    "summary": "三星显示与 iQOO 联合举办屏幕技术沟通会，iQOO 旗下新一代旗舰手机 iQOO 16 正式登场 ...",
+    "createdAt": "2026-12-29T15:17:13.122Z",
+    "publishDate": "2026-12-29T15:17:13.122Z",
+    "order": 1798557433122,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" },
+      { "siteName": "快科技" }
+    ],
+    "date": "2026-12-29 23:17:13",
+    "uuid": "77092213-e715-46e7-bb7d-2e1c678816ec"
+  },
+  {
+    "id": "8zGAy2955Ri",
+    "title": "Velo 披露攻击技术细节：黑客利用遗留管理员权限盗取 VELO，正评估用户赔偿方案",
+    "summary": "近期发生未经授权的 VELO 转账事件，系攻击者针对多个旧版 DeFi 智能合约发起的协同攻击 ...",
+    "createdAt": "2026-12-29T15:17:13.150Z",
+    "publishDate": "2026-12-29T15:17:13.151Z",
+    "order": 1798557433151,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "theblockbeats.info" },
+      { "siteName": "techflowpost.com" },
+      { "siteName": "Odaily" }
+    ],
+    "date": "2026-12-29 23:17:13",
+    "uuid": "aee524d4-4b7f-402c-83a2-23c535ecec06"
+  },
+  {
+    "id": "8zG9WC3I4zy",
+    "title": "瑞莎 mcDuck 开源双足机器人套件预售 2499 元",
+    "summary": "瑞莎推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元 ...",
+    "createdAt": "2026-12-29T15:17:13.779Z",
+    "publishDate": "2026-12-29T15:17:13.779Z",
+    "order": 1798557433779,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "ITBear科技资讯" },
+      { "siteName": "IT 之家" }
+    ],
+    "date": "2026-12-29 23:17:13",
+    "uuid": "8e430d7c-01f4-4ef4-814f-2d0137d0d7f2"
+  },
+  {
+    "id": "8zG9qMgDaTe",
+    "title": "谷歌安全团队发现网络入侵 未涉及客户及训练数据泄露",
+    "summary": "2026 年 12 月 24 日和 25 日，谷歌托管 Gemini 模型的独立云测试环境遭遇网络入侵。攻击者利用涉及员工凭证的漏洞，获取两个广泛可用的 AI 模型版本的代码副本 ...",
+    "createdAt": "2026-12-29T14:57:13.447Z",
+    "publishDate": "2026-12-29T14:57:13.447Z",
+    "order": 1798556233447,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "格隆汇" },
+      { "siteName": "Odaily" },
+      { "siteName": "财联社" }
+    ],
+    "date": "2026-12-29 22:57:13",
+    "uuid": "0c7837c1-04c0-4b59-88c0-6ee1338682eb"
+  },
+  {
+    "id": "8zFlY0Ew7Qf",
+    "title": "国家能源局规范电力新业态并网 明确接入流程和投资运营管理要求",
+    "summary": "国家能源局印发《电力领域新业态并网技术经济规范（暂行）》，共分 6 部分。总则明确适用范围、原则等。并网接入方式明确电压等级等要求。并网流程明确具体流程、争议解决及电网企业职责 ...",
+    "createdAt": "2026-12-29T14:52:07.144Z",
+    "publishDate": "2026-12-29T14:52:07.144Z",
+    "order": 1798555927144,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "中证网" },
+      { "siteName": "36Kr" },
+      { "siteName": "财联社" }
+    ],
+    "date": "2026-12-29 22:52:07",
+    "uuid": "58f870e5-4d97-4fa9-9728-425cd5e765ea"
+  },
+  {
+    "id": "8zFrcYsYfYy",
+    "title": "光明肉业：子公司光明农牧拟剥离生猪养殖业务",
+    "summary": "光明肉业公告，拟通过资产交易和猪场租赁的方式，将子公司光明农牧的生猪养殖业务整体转移至公司实控人光明集团下属全资孙公司牛奶集团 ...",
+    "createdAt": "2026-12-29T14:32:07.472Z",
+    "publishDate": "2026-12-29T14:32:07.472Z",
+    "order": 1798554727472,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "财经网" },
+      { "siteName": "第一财经" },
+      { "siteName": "格隆汇" }
+    ],
+    "date": "2026-12-29 22:32:07",
+    "uuid": "7d3b5060-a8cc-4d1b-a6cc-4b495102c4f5"
+  },
+  {
     "id": "8zFbv7wzoqi",
     "title": "马斯克回应英伟达芯片采购传闻 称 SpaceX 并未获得特殊价格",
     "summary": "马斯克在 X 平台发文，回应有关英伟达向 SpaceX 提供特殊采购优惠的报道，称 SpaceX 采购英伟达芯片的价格与其他客户一致，英伟达定价严格 ...",
