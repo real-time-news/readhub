@@ -1,5 +1,168 @@
 [
   {
+    "id": "8zGv0o5Q7SL",
+    "title": "东软医疗启动 IPO 辅导",
+    "summary": "东软医疗系统股份有限公司拟首次公开发行股票并上市，已在辽宁证监局办理辅导备案登记，辅导券商为中信证券 ...",
+    "createdAt": "2026-12-30T02:02:12.411Z",
+    "publishDate": "2026-12-30T02:02:12.411Z",
+    "order": 1798596132411,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "36Kr" },
+      { "siteName": "财联社" }
+    ],
+    "date": "2026-12-30 10:02:12",
+    "uuid": "a157393f-a54f-44e5-b58d-f532547d49fa"
+  },
+  {
+    "id": "8zGw6fD6UhM",
+    "title": "支付清算协会回应黑客借 AI 攻击：支付机构未接入企业与银行间直连付款通道 将督促银行、支付机构全面排查隐患",
+    "summary": "针对黑客借助 AI 攻击多家银企直连账户的情况，相关方面回应称支付机构未接入企业与银行机构间的直连付款通道，初步核实目前主要是与银行、支付机构直连的企业端财务系统遭零星攻击 ...",
+    "createdAt": "2026-12-30T01:57:07.241Z",
+    "publishDate": "2026-12-30T01:57:07.241Z",
+    "order": 1798595827241,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "同花顺财经" },
+      { "siteName": "财联社" },
+      { "siteName": "界面" },
+      { "siteName": "格隆汇" },
+      { "siteName": "新浪科技" }
+    ],
+    "date": "2026-12-30 09:57:07",
+    "uuid": "73aa98d5-e79b-4479-851c-12ff973ddd57"
+  },
+  {
+    "id": "8zGta6vMRDX",
+    "title": "中国证券业协会：关于受理证券业人工智能应用发展联盟成员加入申请的公告",
+    "summary": "中国证券业协会为推动人工智能在证券行业的应用，促进行业交流与协作，启动证券业人工智能应用发展联盟成员自主申请工作 ...",
+    "createdAt": "2026-12-30T01:27:12.566Z",
+    "publishDate": "2026-12-30T01:27:12.566Z",
+    "order": 1798594032566,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "同花顺财经" },
+      { "siteName": "华尔街见闻" },
+      { "siteName": "格隆汇" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" },
+      { "siteName": "第一财经" }
+    ],
+    "date": "2026-12-30 09:27:12",
+    "uuid": "aec2b48b-3163-4fa0-b124-02e986d9e1ca"
+  },
+  {
+    "id": "8zGrrLJRa03",
+    "title": "多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流模型 PITA",
+    "summary": "中科大等团队提出 PITA，一种直接对 RGB 像素与文本嵌入联合建模的统一连续流模型，采用双教师双向表征对齐，指导 Transformer 学习空间结构与视觉语义，推理无需外部视觉编解码器 ...",
+    "createdAt": "2026-12-30T01:07:13.550Z",
+    "publishDate": "2026-12-30T01:07:13.550Z",
+    "order": 1798592833550,
+    "type": "topic",
+    "up": false,
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "date": "2026-12-30 09:07:13",
+    "uuid": "f08d2fbb-a60b-4b6c-9a7c-56723b514988"
+  },
+  {
+    "id": "8zGq1V1tBzW",
+    "title": "法拉第未来宣布实施反向拆股",
+    "summary": "Faraday Future 宣布对每股面值均为 0.0001 美元的 A 类普通股和 B 类普通股实施 80 合 1 反向拆股 ...",
+    "createdAt": "2026-12-30T01:07:12.332Z",
+    "publishDate": "2026-12-30T01:07:12.332Z",
+    "order": 1798592832332,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "36Kr" },
+      { "siteName": "财联社" },
+      { "siteName": "同花顺财经" },
+      { "siteName": "财经网" }
+    ],
+    "date": "2026-12-30 09:07:12",
+    "uuid": "16cd4adc-6b2d-4e53-9b92-2bc565bcb751"
+  },
+  {
+    "id": "8zGrrmSyUSo",
+    "title": "田渊栋被 Meta 裁后创业 团队 4 个月训出 400 亿参数模型",
+    "summary": "田渊栋曾因「蚂蚁之问」引发争议，离开 Meta 后创办 Recursive，靠自动化 AI 研究系统 Eureka Machine，不到 4 个月从零训出 400 亿参数本地编程模型 Flint ...",
+    "createdAt": "2026-12-30T01:07:12.335Z",
+    "publishDate": "2026-12-30T01:07:12.335Z",
+    "order": 1798592832335,
+    "type": "topic",
+    "up": false,
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "date": "2026-12-30 09:07:12",
+    "uuid": "0aa6d12d-b9ac-4f65-ada6-b5cfcdd58ac0"
+  },
+  {
+    "id": "8zFgwQPD9S6",
+    "title": "MIT 科学家改造细菌以废塑料为原料合成维生素与牛奶蛋白",
+    "summary": "MIT 科学家改造贝氏不动杆菌，联合企业研发两阶段工艺，先将聚乙烯塑料化学分解为二羧酸，再让改造后的细菌利用这些小分子，合成维生素 B2、β- 胡萝卜素、酪蛋白及肌红蛋白等营养物质，还以此制作出蛋白棒原型 ...",
+    "createdAt": "2026-12-30T01:02:13.101Z",
+    "publishDate": "2026-12-30T01:02:13.101Z",
+    "order": 1798592533101,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "微信公众号" },
+      { "siteName": "麻省理工科技评论" }
+    ],
+    "date": "2026-12-30 09:02:13",
+    "uuid": "2344a463-c468-4821-ac49-4d742b74ead5"
+  },
+  {
+    "id": "8zGrrZLS7fr",
+    "title": "一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型 NeuroPlato",
+    "summary": "清华大学贾晓轩、王立元团队提出跨模态、跨物种的通用大脑基础模型 NeuroPlato，打通图像与人、猴、鼠的七种脑信号，实现视觉编码、解码及脑信号转换 ...",
+    "createdAt": "2026-12-30T01:02:12.500Z",
+    "publishDate": "2026-12-30T01:02:12.500Z",
+    "order": 1798592532500,
+    "type": "topic",
+    "up": false,
+    "newsArray": [{ "siteName": "微信公众号" }],
+    "date": "2026-12-30 09:02:12",
+    "uuid": "ea9ed3fc-2646-4dab-ba97-71d9c7b10cf8"
+  },
+  {
+    "id": "8zFtqlmkv3s",
+    "title": "Claude 被曝暗藏设备检查程序，「去 Claude 化」运动升级",
+    "summary": "Anthropic 被曝在 Claude 桌面客户端内置可远程激活的隐藏设备检查程序，未经用户授权收集硬件、网络、键鼠操作等大量信息，引发「间谍软件」质疑 ...",
+    "createdAt": "2026-12-30T01:02:11.221Z",
+    "publishDate": "2026-12-30T01:02:11.221Z",
+    "order": 1798592531221,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "微信公众号" },
+      { "siteName": "麻省理工科技评论" }
+    ],
+    "date": "2026-12-30 09:02:11",
+    "uuid": "8c83cfe0-fe06-49a4-a74e-09fa7fdf57af"
+  },
+  {
+    "id": "8zGqioiTAnk",
+    "title": "澜起科技量产两款客户端 PMIC 产品 拓展内存模组配套芯片布局",
+    "summary": "澜起科技宣布其两款客户端电源管理芯片（PMIC）M88P5200 和 M88P5120 均已成功实现量产 ...",
+    "createdAt": "2026-12-30T01:02:11.223Z",
+    "publishDate": "2026-12-30T01:02:11.223Z",
+    "order": 1798592531223,
+    "type": "topic",
+    "up": false,
+    "newsArray": [
+      { "siteName": "第一财经" },
+      { "siteName": "36Kr" },
+      { "siteName": "格隆汇" },
+      { "siteName": "财联社" }
+    ],
+    "date": "2026-12-30 09:02:11",
+    "uuid": "22b08597-da9c-40a8-acda-a6db36206523"
+  },
+  {
     "id": "8zFdLNLULCL",
     "title": "苹果批准三星新一代 OLED 材料用于 iPhone 20 周年机型",
     "summary": "苹果已批准三星显示新一代 OLED 材料 M17 用于 iPhone 20 周年机型，相关屏幕预计 2027 年 5 月至 6 月获准量产，该新材料有望提升屏幕色彩表现和显示效果 ...",
